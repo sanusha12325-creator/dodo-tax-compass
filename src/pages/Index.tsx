@@ -27,6 +27,12 @@ const Index = () => {
       path: "/tax",
     },
     {
+      title: t("index.tax2027.title"),
+      description: t("index.tax2027.desc"),
+      icon: Calculator,
+      path: "/tax-2027",
+    },
+    {
       title: t("index.checklist.title"),
       description: t("index.checklist.desc"),
       icon: ClipboardCheck,

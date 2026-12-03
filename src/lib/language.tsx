@@ -367,6 +367,8 @@ const translations: Record<string, Record<Language, string>> = {
   "example.currency": { ru: "Валюта счёта", en: "Account currency" },
   "example.rubles": { ru: "Рубли", en: "Rubles" },
 
+  "index.tax2027.title": { ru: "Рассчитать налог по операции в 2027 году", en: "Calculate tax in 2027" },
+  "index.tax2027.desc": { ru: "Налоги по опционам и дивидендам с 2027 года", en: "Option and dividend taxes from 2027" },
   "index.checklist.title": { ru: "Чек-лист", en: "Checklist" },
   "index.checklist.desc": { ru: "Пошаговый чек-лист для акционеров и опционеров", en: "Step-by-step checklist for shareholders and option holders" },
 };
